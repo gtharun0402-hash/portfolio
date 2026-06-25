@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 
 const Portfolio = () => {
-  const [activeSection, setActiveSection] = useState('home')
+  const [, setActiveSection] = useState('home')
   const [isScrolled, setIsScrolled] = useState(false)
 
   useEffect(() => {
