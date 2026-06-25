@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react'
 
 const Portfolio = () => {
-  const [, setActiveSection] = useState('home')
   const [isScrolled, setIsScrolled] = useState(false)
 
   useEffect(() => {
@@ -31,7 +30,6 @@ const Portfolio = () => {
       tech: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vite'],
       live: 'https://salonbooking-omega.vercel.app',
       github: 'https://github.com/gtharun0402-hash/salonbooking',
-      color: '#E3D481',
     },
   ]
 
@@ -44,11 +42,7 @@ const Portfolio = () => {
           <span className="text-xl font-bold text-white">Tharun<span className="text-indigo-400">.</span></span>
           <div className="flex gap-8">
             {['About', 'Skills', 'Projects', 'Contact'].map((item) => (
-              <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
-                className="text-sm text-gray-400 hover:text-white transition-colors"
-              >
+              <a key={item} href={`#${item.toLowerCase()}`} className="text-sm text-gray-400 hover:text-white transition-colors">
                 {item}
               </a>
             ))}
@@ -71,16 +65,10 @@ const Portfolio = () => {
             I build modern, full-stack web applications with clean UI and real backend integrations.
           </p>
           <div className="flex gap-4 justify-center pt-4">
-            <a
-              href="#projects"
-              className="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-full text-sm font-medium transition-all"
-            >
+            <a href="#projects" className="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-full text-sm font-medium transition-all">
               View Projects
             </a>
-            <a
-              href="#contact"
-              className="px-8 py-3 border border-white/20 hover:border-white/50 text-white rounded-full text-sm font-medium transition-all"
-            >
+            <a href="#contact" className="px-8 py-3 border border-white/20 hover:border-white/50 text-white rounded-full text-sm font-medium transition-all">
               Contact Me
             </a>
           </div>
@@ -126,10 +114,7 @@ const Portfolio = () => {
                   <span className="text-gray-500">{skill.level}%</span>
                 </div>
                 <div className="w-full bg-white/10 rounded-full h-2">
-                  <div
-                    className="bg-indigo-500 h-2 rounded-full transition-all duration-1000"
-                    style={{ width: `${skill.level}%` }}
-                  />
+                  <div className="bg-indigo-500 h-2 rounded-full" style={{ width: `${skill.level}%` }} />
                 </div>
               </div>
             ))}
@@ -176,10 +161,7 @@ const Portfolio = () => {
           <p className="text-gray-400 leading-relaxed">
             I'm currently open to new opportunities. Whether you have a project in mind or just want to connect, feel free to reach out!
           </p>
-          <a
-            href="mailto:g.tharun0402@gmail.com"
-            className="inline-block px-10 py-4 bg-indigo-600 hover:bg-indigo-700 text-white rounded-full text-base font-medium transition-all"
-          >
+          <a href="mailto:g.tharun0402@gmail.com" className="inline-block px-10 py-4 bg-indigo-600 hover:bg-indigo-700 text-white rounded-full text-base font-medium transition-all">
             Say Hello 👋
           </a>
           <div className="flex justify-center gap-6 pt-4">
