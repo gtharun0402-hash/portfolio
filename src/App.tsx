@@ -30,6 +30,7 @@ const Portfolio = () => {
       tech: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vite'],
       live: 'https://salonbooking-omega.vercel.app',
       github: 'https://github.com/gtharun0402-hash/salonbooking',
+      figma: 'https://www.figma.com/design/aPO6UCVw48IzpTv6JRV6Rd/salon?node-id=0-1&t=ny32HvZHtHqkWmqs-1',
     },
   ]
 
@@ -59,7 +60,7 @@ const Portfolio = () => {
           <div className="space-y-2">
             <p className="text-indigo-400 text-sm tracking-widest uppercase">Hello, I'm</p>
             <h1 className="text-6xl font-bold text-white">Tharun G</h1>
-            <p className="text-2xl text-gray-400">Full Stack Developer</p>
+            <p className="text-2xl text-gray-400">Full Stack Developer & UI/UX Designer</p>
           </div>
           <p className="text-gray-500 text-lg leading-relaxed max-w-xl mx-auto">
             I build modern, full-stack web applications with clean UI and real backend integrations.
@@ -81,7 +82,7 @@ const Portfolio = () => {
           <h2 className="text-4xl font-bold text-white mb-12 text-center">About <span className="text-indigo-400">Me</span></h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="space-y-4 text-gray-400 leading-relaxed">
-              <p>I'm a Full Stack Developer passionate about building clean, functional web applications that solve real-world problems.</p>
+              <p>I'm a Full Stack Developer & UI/UX Designer passionate about building clean, functional web applications that solve real-world problems.</p>
               <p>I recently built <span className="text-indigo-400 font-medium">SalonMate</span> — a full-stack salon booking platform with authentication, real-time database, and deployment on Vercel.</p>
               <p>I enjoy turning UI/UX designs into working code, connecting frontends to real backends, and shipping products that work.</p>
             </div>
@@ -131,7 +132,10 @@ const Portfolio = () => {
               <div key={project.name} className="border border-white/10 rounded-3xl p-8 hover:border-indigo-400/50 transition-all duration-300 bg-white/[0.02]">
                 <div className="flex justify-between items-start mb-4">
                   <h3 className="text-2xl font-bold text-white">{project.name}</h3>
-                  <div className="flex gap-3">
+                  <div className="flex gap-3 flex-wrap">
+                    <a href={project.figma} target="_blank" rel="noopener noreferrer" className="text-sm text-purple-400 hover:text-purple-300 border border-purple-500/30 px-4 py-1.5 rounded-full transition-all">
+                      Figma
+                    </a>
                     <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-sm text-gray-400 hover:text-white border border-white/20 px-4 py-1.5 rounded-full transition-all">
                       GitHub
                     </a>
