@@ -32,11 +32,18 @@ const Portfolio = () => {
       github: 'https://github.com/gtharun0402-hash/salonbooking',
       figma: 'https://www.figma.com/design/aPO6UCVw48IzpTv6JRV6Rd/salon?node-id=0-1&t=ny32HvZHtHqkWmqs-1',
     },
+    {
+      name: 'Meganar Employee Panel',
+      description: 'Frontend built during a group internship project at Meganar Technologies. Developed the employee management panel covering attendance, leave requests, salary view, and profile management.',
+      tech: ['HTML', 'CSS', 'JavaScript', 'React'],
+      live: 'https://meganar-employee-panel.vercel.app/',
+      github: 'https://github.com/gtharun0402-hash/Meganar-Employee-Panel',
+      figma: '',
+    },
   ]
 
   return (
     <div className="bg-[#0A0A0A] text-white min-h-screen font-sans">
-
       {/* Navbar */}
       <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-[#0A0A0A]/90 backdrop-blur border-b border-white/10' : 'bg-transparent'}`}>
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
@@ -88,10 +95,10 @@ const Portfolio = () => {
             </div>
             <div className="grid grid-cols-2 gap-4">
               {[
-                { label: 'Projects', value: '1+' },
+                { label: 'Projects', value: '2+' },
                 { label: 'Tech Stack', value: '9+' },
-                { label: 'Deployed Apps', value: '1' },
-                { label: 'GitHub Repos', value: '1+' },
+                { label: 'Deployed Apps', value: '2' },
+                { label: 'GitHub Repos', value: '2+' },
               ].map((stat) => (
                 <div key={stat.label} className="border border-white/10 rounded-2xl p-6 text-center">
                   <p className="text-3xl font-bold text-indigo-400">{stat.value}</p>
@@ -133,9 +140,11 @@ const Portfolio = () => {
                 <div className="flex justify-between items-start mb-4">
                   <h3 className="text-2xl font-bold text-white">{project.name}</h3>
                   <div className="flex gap-3 flex-wrap">
-                    <a href={project.figma} target="_blank" rel="noopener noreferrer" className="text-sm text-purple-400 hover:text-purple-300 border border-purple-500/30 px-4 py-1.5 rounded-full transition-all">
-                      Figma
-                    </a>
+                    {project.figma && (
+                      <a href={project.figma} target="_blank" rel="noopener noreferrer" className="text-sm text-purple-400 hover:text-purple-300 border border-purple-500/30 px-4 py-1.5 rounded-full transition-all">
+                        Figma
+                      </a>
+                    )}
                     <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-sm text-gray-400 hover:text-white border border-white/20 px-4 py-1.5 rounded-full transition-all">
                       GitHub
                     </a>
@@ -183,7 +192,6 @@ const Portfolio = () => {
       <footer className="py-8 text-center text-gray-600 text-sm border-t border-white/5">
         Built by Tharun G — 2026
       </footer>
-
     </div>
   )
 }
