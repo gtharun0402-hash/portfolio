@@ -12,11 +12,14 @@ const Portfolio = () => {
   }, [])
 
   const skills = [
+    { name: 'HTML', level: 85 },
+    { name: 'CSS', level: 80 },
+    { name: 'JavaScript', level: 75 },
     { name: 'React', level: 70 },
-    { name: 'TypeScript', level: 60 },
-    { name: 'Tailwind CSS', level: 75 },
-    { name: 'Supabase', level: 65 },
-    { name: 'PostgreSQL', level: 55 },
+    { name: 'Node.js', level: 60 },
+    { name: 'Express.js', level: 60 },
+    { name: 'MongoDB', level: 55 },
+    { name: 'Supabase', level: 60}, 
     { name: 'Git & GitHub', level: 70 },
     { name: 'Figma', level: 65 },
     { name: 'Vite', level: 60 },
